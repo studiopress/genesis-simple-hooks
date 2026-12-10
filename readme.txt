@@ -3,7 +3,7 @@ Contributors: nathanrice, studiopress
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5553118
 Tags: hooks, genesis, genesiswp, studiopress
 Requires at least: 4.7.2
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.2
 Stable tag: 2.3.2
 
